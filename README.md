@@ -2,6 +2,19 @@
 
 Real-time pose detection and skeleton visualization using TensorFlow.js and modern web technologies.
 
+## Table of Contents
+
+- [Features](#features)
+- [Quick Start](#quick-start)
+  - [Docker (Recommended)](#docker-recommended)
+  - [Development](#development)
+- [Usage](#usage)
+- [Requirements](#requirements)
+- [Cross-Platform Support](#cross-platform-support)
+- [Technology Stack](#technology-stack)
+- [Browser Requirements](#browser-requirements)
+- [Performance](#performance)
+
 ## Features
 
 - Real-time pose detection with TensorFlow.js
@@ -17,7 +30,7 @@ Real-time pose detection and skeleton visualization using TensorFlow.js and mode
 ```bash
 # Build and run
 docker build -t skeleton-cam .
-docker run -p 3000:3000 skeleton-cam
+docker run --rm -p 3000:80 skeleton-cam
 
 # Open http://localhost:3000
 ```
@@ -28,6 +41,26 @@ docker run -p 3000:3000 skeleton-cam
 npm install
 npm run dev
 ```
+
+## Usage
+
+1. Allow camera permissions when prompted
+2. Position yourself in front of the camera
+3. Green skeleton overlay will appear on detected poses
+4. Red dots show detected keypoints
+
+## Requirements
+
+- Modern browser with WebRTC support
+- Camera permissions required
+- **HTTPS required for camera access** (except localhost)
+- WebGL support recommended
+
+## Troubleshooting
+
+- **Black screen**: Check browser console for camera permission errors
+- **Camera access denied**: Use `https://` or run on `localhost`
+- **No skeleton overlay**: Ensure you're visible in the camera frame
 
 ## Cross-Platform Support
 
